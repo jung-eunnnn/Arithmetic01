@@ -1,0 +1,84 @@
+프롬포트 : 서술방식
+
+Context == 문맥 == 상황
+Constraints == 산출물 관리
+
+PCTF
+Persona, Context, Task, Format
+
+7framework
+
+ICL (In-Context Learning) :   상황 내 학습
+COT :기능/ 비기능 요구사항에 대해 잘 알고 있어야함..
+
+web/desktop/CLI
+
+ gpt cli == codex
+
+
+
+CLI vs GUI (cline)
+		GUI ->  command가 없음.
+
+
+프로그래밍 언어(2024) --> 자연어 입력(2025)
+
+
+git  환경설정
+
+
+C:\Users\usejen_id\Desktop>git config --global user.name "jung-eunnnn"
+C:\Users\usejen_id\Desktop>git config --global --global user.email "hime041414@gamail.com"
+C:\Users\usejen_id\Desktop>git config --global credential.helper store
+
+jeunlee14 token : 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
+jung-eunnnn : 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
+
+
+work flow 단계마다 아래 actotion 진행
+=>  Report folder를 만들어서 지금 작업한 내용을 보고서로 내보내줘
+
+코드를 리뷰하는게 아니라 프롬포트를 리뷰!! <- 프롬포트를 저장해야 해
+
+
+
+
+
+책을 빌리는 기능이 필요하다 -> 문제인식 X, 산출물임
+로그인 화면을 만들자 -> 문제인식 x,   이메일 오류/비밀번호 오류 각각 처리 -> 문제인식 O
+
+아키텍쳐 : 구성요소(component)간의  relationship
+온톨로지 : 개념(객체)과 개념(객체)사이의 relationship
+
+
+팀으로 할때도 RBAC를 기반으로 하기
+PID가 뭐지 -> readme file, 문서,
+폴더
+1.docx (PID, 문서, RBAC라는 말이 반드시 포함되어야 함....)
+2.report (보고서)
+3.prompt (프롬포트)
+ 
+
+역할에 따라 to do list가 다 달라야한다..
+admin과 viewer가 하는 일이 다르니까
+
+
+The Mom Test & 문제 인식 훈련
+잘못된 질문의 예:
+"제가 만든 설비 모니터링 앱 어때요?" → 칭찬만 들을 것
+"이런 기능이 있으면 사용하시겠어요?" → 가짜 약속만 받을 것
+"이 앱에 얼마 지불하시겠어요?" → 현실성 없는 답변만 받을 것
+
+올바른 질문의 예:
+"최근에 설비 점검하면서 가장 답답했던 순간이 언제였나
+요?" → 진짜 문제 발견
+"지금은 그 상황을 어떻게 해결하고 계세요?" → 현재 우회 방법 파악
+"그 방법의 어떤 점이 불편하세요 → 개선 포인트 확인
+
+
+핵심 원칙 3가지:
+당신의 아이디어에 대해 말하지 마라
+미래나 가정에 대해 묻지 마라
+과거의 구체적인 행동에 대해 물어라
+
+main의 readme file이 있어야함!!
