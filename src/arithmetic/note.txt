@@ -1,3 +1,7 @@
+https://github.com/kznetwork/CursorAI/
+
+// 1일차
+
 프롬포트 : 서술방식
 
 Context == 문맥 == 상황
@@ -34,6 +38,7 @@ C:\Users\usejen_id\Desktop>git config --global credential.helper store
 jeunlee14 token : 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
 jung-eunnnn : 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
 
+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
 
 work flow 단계마다 아래 actotion 진행
 =>  Report folder를 만들어서 지금 작업한 내용을 보고서로 내보내줘
@@ -82,3 +87,67 @@ The Mom Test & 문제 인식 훈련
 과거의 구체적인 행동에 대해 물어라
 
 main의 readme file이 있어야함!!
+
+
+
+// 2일차
+실패 조건이 정의되지 않으면, 성공은 합의 될 수 없다.
+ 
+TDD
+
+PRD : 구현에 목적이 x, 실패 조건 중심
+readme file : 작업지시서, overview가 아님.. (TDD, approch method 기반)
+
+1. 절차 (Red, Green, Refactor 단계가 다 포함되어 있나?)
+2. 기술 (Red단계에선 뭘해야하지?,  Green단계에선 뭘 해야하지? refactor단계에선 뭘 해야하지?)
+3. 산출물
+
+
+
+C2C ->  추적성을 위해 사용
+
+
+ PRD 
+1. 개요
+2. 기능 요구사항
+3. 비기능 요구사항
+4. Technical constraints
+5. Out of Scope
+
+C2C를 통해 항상 시작과 끝이 있어야함....
+
+
+
+시나리오 생성 시 :
+1. 트리플 A 방식 
+2. Gherkin방식(Given-When-Then)
+
+
+waterfall / pipeline 방식 => 추적성이 약함...
+
+
+
+생성해 준 PRD 검토하기 : RAG를 사용해서 하기 (할루시네이션 예방 목적)
+
+readme file 생성 시 to do list를 먼저 만드는게 나음...
+
+test는 시나리오 기반
+
+사용자 여정
+1. 진입점 (entry)
+2. 핵심 행위 (core Action)
+3. 결과 확인 (outcome)
+
+
+TDD에서 실패하는 test : Test case
+RED단계에서는 구현까지 필요없음. TC만 찾으면 됨. (프롬프팅으로 조절)
+Green단계에서 구현해야함.
+
+테스트 방법
+1.Cover and Modify
+2. Edit and Pray
+
+
+
+
+
